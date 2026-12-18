@@ -3,118 +3,381 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meesum Engineering | Industrial Steam Solutions</title>
-<meta name="description" content="Meesum Engineering - Industrial Steam Generators and Engineering Solutions.">
+<title>MEESUM ENGINEERING | SteamGen</title>
+<meta name="description" content="SteamGen Industrial Steam Generators by MEESUM ENGINEERING.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;color:#263449;line-height:1.7;background:#fff}
-header{background:#10243e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:24px;font-weight:bold;color:#e5b95c}
-.logo span{display:block;font-size:11px;letter-spacing:3px;color:white}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{background:linear-gradient(120deg,#10243e,#193d60);color:white;padding:90px 8%;text-align:center}
-.hero h1{font-size:42px;line-height:1.2;margin-bottom:20px}
-.hero h1 span{color:#e5b95c}
-.hero p{max-width:720px;margin:0 auto 28px;color:#e2e8f0}
-.btn{display:inline-block;background:#d9ad50;color:#10243e;padding:12px 25px;text-decoration:none;font-weight:bold;border-radius:4px}
-section{padding:65px 8%}
-.section-title{text-align:center;color:#10243e;font-size:30px;margin-bottom:12px}
-.subtitle{text-align:center;color:#718096;margin-bottom:35px}
-.about{background:#f5f7fa}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;padding:25px;border-radius:8px;box-shadow:0 4px 18px #10243e12;border-top:3px solid #d9ad50}
-.card h3{color:#10243e;margin-bottom:10px}
-.product{background:#10243e;color:white}
-.product .section-title{color:white}
-.product-box{max-width:850px;margin:auto;background:#fff;color:#263449;border-radius:10px;padding:30px}
-.product-box h3{color:#10243e;font-size:25px;margin-bottom:10px}
-.specs{width:100%;border-collapse:collapse;margin-top:20px}
-.specs td{padding:11px;border-bottom:1px solid #e5e7eb}
-.specs td:first-child{font-weight:bold;color:#10243e;width:48%}
-.note{font-size:12px;color:#718096;margin-top:15px}
-.contact{text-align:center;background:#f5f7fa}
-footer{background:#0b192b;color:#cbd5e1;text-align:center;padding:25px}
-footer strong{color:#e5b95c}
-@media(max-width:650px){
-header{justify-content:center;gap:15px}
-nav{text-align:center}
-nav a{display:inline-block;margin:5px}
-.hero{padding:65px 6%}
-.hero h1{font-size:32px}
-section{padding:48px 6%}
+:root {
+  --navy:#102744;
+  --blue:#1b4268;
+  --orange:#f28c28;
+  --light:#f3f6fa;
+  --white:#ffffff;
+  --text:#263445;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.6;
+}
+.wrap {width:92%;max-width:1150px;margin:auto}
+header {
+  background:var(--navy);
+  color:white;
+  border-bottom:4px solid var(--orange);
+}
+.nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:18px 0;
+  gap:15px;
+}
+.logo {font-size:22px;font-weight:bold;letter-spacing:1px}
+.logo span {color:var(--orange)}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:var(--orange)}
+.hero {
+  background:linear-gradient(120deg,#102744,#1b4268);
+  color:white;
+  padding:75px 0;
+}
+.hero h1 {font-size:clamp(34px,5vw,55px);line-height:1.15;margin:12px 0}
+.hero p {max-width:650px;color:#e1e9f1;font-size:17px}
+.tag {color:#ffb15f;font-weight:bold;letter-spacing:2px}
+.btn {
+  display:inline-block;
+  background:var(--orange);
+  color:#17283b;
+  padding:12px 22px;
+  border-radius:5px;
+  font-weight:bold;
+  text-decoration:none;
+  margin:12px 8px 0 0;
+}
+.btn:hover {opacity:.88}
+.hero-box {
+  margin-top:25px;
+  padding:22px;
+  border:1px solid #64809b;
+  border-radius:10px;
+  background:#173b60;
+}
+section {padding:65px 0}
+.heading {text-align:center;margin-bottom:35px}
+.heading h2 {font-size:32px;color:var(--navy);margin:0}
+.heading p {color:#6b7888}
+.models {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.model {
+  border:1px solid #e0e6ed;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 18px rgba(16,39,68,.07);
+  background:white;
+}
+.model-image {
+  height:190px;
+  background:#e9eef4;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#60758a;
+  font-size:14px;
+  font-weight:bold;
+  border-bottom:3px solid var(--orange);
+}
+.model-image span {
+  border:1px dashed #8294a6;
+  padding:25px;
+  border-radius:6px;
+}
+.model-info {padding:18px}
+.model-info h3 {color:var(--navy);font-size:18px;margin:0}
+.capacity {color:var(--orange);font-weight:bold;font-size:17px}
+.model-info p {font-size:14px;color:#6b7888}
+.features {background:var(--light)}
+.feature-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+.feature {
+  background:white;
+  padding:22px;
+  border-left:4px solid var(--orange);
+  border-radius:6px;
+  font-weight:bold;
+  color:var(--navy);
+}
+.heating-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.heating-card {
+  padding:25px;
+  border:1px solid #dce4ec;
+  border-radius:8px;
+  text-align:center;
+}
+.heating-card h3 {color:var(--navy)}
+.contact {
+  background:var(--navy);
+  color:white;
+}
+.contact .heading h2 {color:white}
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.contact-card {
+  background:#173b60;
+  padding:25px;
+  border-radius:9px;
+}
+.contact-card a {color:#ffb15f}
+input,select,textarea {
+  width:100%;
+  padding:12px;
+  margin:7px 0;
+  border:1px solid #ccd5df;
+  border-radius:5px;
+  font:inherit;
+}
+textarea {min-height:100px}
+button {
+  border:0;
+  cursor:pointer;
+  font:inherit;
+}
+footer {
+  background:#091a2d;
+  color:#c4cfda;
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+}
+@media(max-width:800px) {
+  .models {grid-template-columns:repeat(2,1fr)}
+  .heating-grid {grid-template-columns:1fr}
+  .contact-grid {grid-template-columns:1fr}
+}
+@media(max-width:520px) {
+  .models,.feature-grid {grid-template-columns:1fr}
+  nav {gap:12px}
+  .hero {padding:50px 0}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">MEESUM ENGINEERING
-<span>INDUSTRIAL STEAM SOLUTIONS</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#products">Products</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="wrap nav">
+    <div class="logo">MEESUM <span>ENGINEERING</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#models">Products</a>
+      <a href="#features">Features</a>
+      <a href="#heating">Heating</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<div class="hero" id="home">
-<h1>Engineering Excellence in<br><span>Steam Solutions</span></h1>
-<p>Industrial Steam Generators, Boiler Solutions and Engineering Services for Industrial Applications.</p>
-<a class="btn" href="#products">Explore Our Product</a>
-</div>
-
-<section class="about" id="about">
-<h2 class="section-title">About Meesum Engineering</h2>
-<p class="subtitle">Engineering solutions focused on industrial needs.</p>
-<div style="max-width:850px;margin:auto;text-align:center">
-<p>Meesum Engineering is focused on industrial steam generation technology and engineering solutions. Our objective is to provide practical, efficient and reliable solutions for industrial applications through engineering design and technical support.</p>
-</div>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="tag">INDUSTRIAL STEAM SOLUTIONS</div>
+    <h1>SteamGen<br>Industrial Steam Generators</h1>
+    <p>
+      MEESUM ENGINEERING offers a range of SteamGen
+      industrial steam generators, with capacities from
+      15 kg/hr to 200 kg/hr.
+    </p>
+    <a class="btn" href="#models">Explore Products</a>
+    <a class="btn" href="#contact">Request a Quote</a>
+    <div class="hero-box">
+      <strong>SteamGen Product Range</strong><br>
+      15 KG/hr | 30 KG/hr | 50 KG/hr | 80 KG/hr |
+      100 KG/hr | 150 KG/hr | 200 KG/hr
+    </div>
+  </div>
 </section>
 
-<section id="products">
-<h2 class="section-title">Our Featured Product</h2>
-<p class="subtitle">Industrial Steam Generation Solutions</p>
-<div class="product-box">
-<h3>MEM MG-SG100-24</h3>
-<p><strong>Vertical Water Tube Steam Generator</strong></p>
-<p>Designed for industrial steam applications with a compact vertical configuration.</p>
-<table class="specs">
-<tr><td>Model</td><td>MG-SG100-24</td></tr>
-<tr><td>Steam Capacity</td><td>100 kg/hr</td></tr>
-<tr><td>Working Pressure</td><td>5 bar</td></tr>
-<tr><td>Maximum Pressure</td><td>6 bar</td></tr>
-<tr><td>Approx. Water Capacity</td><td>24 Litres</td></tr>
-<tr><td>Fuel</td><td>Natural Gas / LPG</td></tr>
-<tr><td>Control Power</td><td>AC 230V</td></tr>
-<tr><td>Series</td><td>MEM 301234</td></tr>
-</table>
-<p class="note">Specifications are preliminary and subject to final technical verification and approved product documentation.</p>
-</div>
+<section id="models">
+  <div class="wrap">
+    <div class="heading">
+      <h2>Our SteamGen Models</h2>
+      <p>Industrial steam generation solutions for different capacity requirements.</p>
+    </div>
+
+    <div class="models">
+
+      <div class="model">
+        <div class="model-image"><span>15 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-15 KG</h3>
+          <div class="capacity">15 KG / HR</div>
+          <p>Compact steam generator model.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>30 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-30 KG</h3>
+          <div class="capacity">30 KG / HR</div>
+          <p>Steam generation for smaller process requirements.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>50 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-50 KG</h3>
+          <div class="capacity">50 KG / HR</div>
+          <p>Industrial steam generation solution.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>80 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-80 KG</h3>
+          <div class="capacity">80 KG / HR</div>
+          <p>Medium-capacity steam generator.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>100 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-100 KG</h3>
+          <div class="capacity">100 KG / HR</div>
+          <p>For higher industrial steam requirements.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>150 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-150 KG</h3>
+          <div class="capacity">150 KG / HR</div>
+          <p>Higher-capacity steam generation solution.</p>
+        </div>
+      </div>
+
+      <div class="model">
+        <div class="model-image"><span>200 KG MODEL IMAGE</span></div>
+        <div class="model-info">
+          <h3>SteamGen MG-SG-200 KG</h3>
+          <div class="capacity">200 KG / HR</div>
+          <p>Largest capacity in the current product range.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
-<section class="about" id="services">
-<h2 class="section-title">Our Engineering Services</h2>
-<p class="subtitle">Practical support for industrial operations</p>
-<div class="cards">
-<div class="card"><h3>Steam Generators</h3><p>Industrial steam generation equipment and solutions.</p></div>
-<div class="card"><h3>Boiler Solutions</h3><p>Boiler installation, operation and maintenance support.</p></div>
-<div class="card"><h3>Technical Support</h3><p>Engineering guidance and technical assistance.</p></div>
-<div class="card"><h3>Safety & Maintenance</h3><p>Industrial equipment safety and maintenance services.</p></div>
-</div>
+<section class="features" id="features">
+  <div class="wrap">
+    <div class="heading">
+      <h2>Control & Safety Features</h2>
+      <p>Essential control and protection functions.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">Automatic Water Level Control</div>
+      <div class="feature">Automatic Pressure Control</div>
+      <div class="feature">Low Water Cut-off Protection</div>
+      <div class="feature">Safety Valve Protection</div>
+    </div>
+    <p style="text-align:center;margin-top:25px">
+      <strong>Electrical Control Supply: 230V AC</strong>
+    </p>
+  </div>
+</section>
+
+<section id="heating">
+  <div class="wrap">
+    <div class="heading">
+      <h2>Heating Options</h2>
+      <p>Available heating configurations.</p>
+    </div>
+    <div class="heating-grid">
+      <div class="heating-card">
+        <h3>Gas Fired</h3>
+        <p>Gas-fired heating option.</p>
+      </div>
+      <div class="heating-card">
+        <h3>Electric</h3>
+        <p>Electric heating option.</p>
+      </div>
+      <div class="heating-card">
+        <h3>Dual Heating</h3>
+        <p>Combined Gas + Electric option.</p>
+      </div>
+    </div>
+    <p style="text-align:center;color:#687789;margin-top:22px">
+      Final technical specifications and electrical ratings
+      will be confirmed for each model.
+    </p>
+  </div>
 </section>
 
 <section class="contact" id="contact">
-<h2 class="section-title">Contact Meesum Engineering</h2>
-<p class="subtitle">For product information and engineering enquiries</p>
-<p>Official contact details will be added here.</p>
+  <div class="wrap">
+    <div class="heading">
+      <h2>Contact MEESUM ENGINEERING</h2>
+      <p>Contact us for product information and quotations.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact Details</h3>
+        <p><strong>Phone / WhatsApp:</strong><br>
+        <a href="https://wa.me/923191215110">+92 319 1215110</a></p>
+        <p><strong>Email:</strong><br>
+        <a href="mailto:meesumengineering@gmail.com">meesumengineering@gmail.com</a></p>
+        <p><strong>Address:</strong><br>
+        Plot No. 1024, Qusim Pride, FB Area,
+        Karachi, Pakistan</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Request a Quotation</h3>
+        <form action="mailto:meesumengineering@gmail.com"
+              method="post" enctype="text/plain">
+          <input name="Name" placeholder="Your Name" required>
+          <input name="Phone" placeholder="Phone Number" required>
+          <select name="Model">
+            <option value="">Select SteamGen Capacity</option>
+            <option>15 KG/hr</option>
+            <option>30 KG/hr</option>
+            <option>50 KG/hr</option>
+            <option>80 KG/hr</option>
+            <option>100 KG/hr</option>
+            <option>150 KG/hr</option>
+            <option>200 KG/hr</option>
+          </select>
+          <textarea name="Requirement"
+                    placeholder="Your Requirement"></textarea>
+          <button class="btn" type="submit">Send Enquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
 </section>
 
 <footer>
-<p><strong>MEESUM ENGINEERING</strong></p>
-<p>Industrial Steam Solutions</p>
-<p>© 2026 Meesum Engineering. All Rights Reserved.</p>
+  © 2026 MEESUM ENGINEERING. All Rights Reserved.
 </footer>
 
 </body>
