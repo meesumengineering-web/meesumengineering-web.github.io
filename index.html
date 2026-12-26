@@ -79,11 +79,17 @@ section {padding:65px 0}
   gap:22px;
 }
 .model {
-  border:1px solid #e0e6ed;
-  border-radius:10px;
+  border:1px solid #d4af37;
+  border-radius:15px;
   overflow:hidden;
-  box-shadow:0 5px 18px rgba(16,39,68,.07);
-  background:white;
+  box-shadow:0 6px 22px rgba(16,39,68,.12);
+  background:#ffffff;
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+
+.model:hover {
+  transform:translateY(-6px);
+  box-shadow:0 12px 28px rgba(16,39,68,.20);
 }
 .model-image {
   height:240px;
