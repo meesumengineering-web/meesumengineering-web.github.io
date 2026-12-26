@@ -107,6 +107,25 @@ section {padding:65px 0}
   box-sizing:border-box;
   transform:none;
 }
+  .model-image img {
+  animation: imageAppear 1.2s ease both;
+  transition: transform 0.5s ease;
+}
+
+.model:hover .model-image img {
+  transform:scale(1.06);
+}
+
+@keyframes imageAppear {
+  from {
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
 .model-image span {
   border:1px dashed #8294a6;
   padding:25px;
