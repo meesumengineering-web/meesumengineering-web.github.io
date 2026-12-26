@@ -72,14 +72,27 @@ nav a:hover {color:var(--orange)}
   object-fit:contain;
   background:#ffffff;
   border:2px solid var(--orange);
-  border-radius:12px;
+  border-radius:14px;
   padding:6px;
-  box-shadow:0 8px 22px rgba(0,0,0,.20);
-  transition:transform .35s ease;
+  box-shadow:0 10px 25px rgba(0,0,0,.22);
+  transition:transform .4s ease, box-shadow .4s ease;
+  animation:heroImageAppear 1s ease both;
 }
 
 .hero-images img:hover {
-  transform:scale(1.04);
+  transform:translateY(-6px) scale(1.03);
+  box-shadow:0 15px 30px rgba(0,0,0,.28);
+}
+
+@keyframes heroImageAppear {
+  from {
+    opacity:0;
+    transform:translateY(15px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
 }
 
 @media(max-width:768px) {
