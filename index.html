@@ -327,46 +327,93 @@ section {padding:65px 0}
   border-color:#b38b20;
 }
 
-.feature-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:20px;
-}
 .heating-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:22px;
 }
+
 .heating-card {
-  padding:25px;
-  border:1px solid #dce4ec;
-  border-radius:8px;
+  padding:28px 22px;
+  border:1px solid #d4af37;
+  border-top:4px solid #d4af37;
+  border-radius:14px;
   text-align:center;
+  background:linear-gradient(145deg,#ffffff,#f1f5f9);
+  box-shadow:0 6px 20px rgba(16,39,68,.10);
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+
+.heating-card:hover {
+  transform:translateY(-7px);
+  box-shadow:0 15px 30px rgba(16,39,68,.20);
+  border-color:#b38b20;
+}
+
+.heating-card h3 {
+  color:var(--navy);
+  font-size:19px;
+  margin-bottom:10px;
 }
 .heating-card h3 {color:var(--navy)}
 .contact {
-  background:var(--navy);
+  background:
+    radial-gradient(circle at 85% 15%,rgba(212,175,55,.15),transparent 32%),
+    linear-gradient(120deg,#102744,#173b60);
   color:white;
+  padding:70px 0;
 }
-.contact .heading h2 {color:white}
+
+.contact .heading h2 {
+  color:#ffffff;
+}
+
+.contact .heading p {
+  color:#dce6f0;
+}
+
 .contact-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:25px;
+  align-items:stretch;
 }
+
 .contact-card {
-  background:#173b60;
-  padding:25px;
-  border-radius:9px;
+  background:linear-gradient(145deg,#1b4268,#102b49);
+  padding:30px;
+  border:1px solid #d4af37;
+  border-radius:15px;
+  box-shadow:0 10px 28px rgba(0,0,0,.20);
+  transition:transform .35s ease,box-shadow .35s ease;
 }
-.contact-card a {color:#ffb15f}
-input,select,textarea {
-  width:100%;
-  padding:12px;
-  margin:7px 0;
-  border:1px solid #ccd5df;
-  border-radius:5px;
-  font:inherit;
+
+.contact-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 16px 32px rgba(0,0,0,.28);
+}
+
+.contact-card h3 {
+  color:#f0c75e;
+  font-size:22px;
+  margin-bottom:22px;
+}
+
+.contact-card p {
+  color:#e4ebf3;
+  line-height:1.8;
+  margin:18px 0;
+}
+
+.contact-card a {
+  color:#ffcf55;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.contact-card a:hover {
+  color:#ffffff;
+  text-decoration:underline;
 }
 textarea {min-height:100px}
 button {
