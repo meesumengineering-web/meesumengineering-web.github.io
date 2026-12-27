@@ -309,12 +309,28 @@ section {padding:65px 0}
   gap:18px;
 }
 .feature {
-  background:white;
-  padding:22px;
-  border-left:4px solid var(--orange);
-  border-radius:6px;
+  background:linear-gradient(145deg,#ffffff,#f1f5f9);
+  padding:25px 20px;
+  border:1px solid #d4af37;
+  border-left:5px solid #d4af37;
+  border-radius:12px;
   font-weight:bold;
   color:var(--navy);
+  box-shadow:0 6px 18px rgba(16,39,68,.10);
+  transition:transform .35s ease, box-shadow .35s ease;
+  position:relative;
+}
+
+.feature:hover {
+  transform:translateY(-6px);
+  box-shadow:0 14px 28px rgba(16,39,68,.18);
+  border-color:#b38b20;
+}
+
+.feature-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
 }
 .heating-grid {
   display:grid;
