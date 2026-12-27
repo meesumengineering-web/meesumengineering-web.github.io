@@ -448,26 +448,7 @@ button {
   font:inherit;
 }
 <footer class="site-footer">
-  <div class="footer-content">
-    <h2>MEESUM ENGINEERING</h2>
-    <div class="footer-line"></div>
-    <p class="footer-tagline">
-      Powering Efficiency, Delivering Reliability.
-    </p>
 
-    <div class="footer-links">
-      <a href="#home">Home</a>
-      <a href="#models">Our Models</a>
-      <a href="#vertical-series">Vertical Series</a>
-      <a href="#contact">Contact Us</a>
-    </div>
-
-    <p class="footer-copy">
-      © 2026 MEESUM ENGINEERING AND MANUFACTURING.
-      All Rights Reserved.
-    </p>
-  </div>
-</footer>
 @media(max-width:800px) {
   .models {grid-template-columns:repeat(2,1fr)}
   .heating-grid {grid-template-columns:1fr}
@@ -775,6 +756,19 @@ button {
       <div class="contact-card">
         <h3>Contact Details</h3>
         <p><strong>Phone / WhatsApp:</strong><br>
+          <footer class="site-footer">
+  <h2>MEESUM ENGINEERING</h2>
+  <p>Powering Efficiency, Delivering Reliability.</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#models">Our Models</a>
+    <a href="#vertical-series">Vertical Series</a>
+    <a href="#contact">Contact Us</a>
+  </div>
+  <p class="footer-copy">
+    © 2026 MEESUM ENGINEERING. All Rights Reserved.
+  </p>
+          </footer>
         <a href="https://wa.me/923191215110">+92 319 1215110</a></p>
         <p><strong>Email:</strong><br>
         <a href="mailto:meesumengineering@gmail.com">meesumengineering@gmail.com</a></p>
@@ -876,6 +870,45 @@ button {
   0% {box-shadow:0 0 0 0 rgba(37,211,102,.45);}
   70% {box-shadow:0 0 0 12px rgba(37,211,102,0);}
   100% {box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+  .site-footer {
+  background:#091a2d;
+  color:#c4cfda;
+  text-align:center;
+  padding:22px 15px 12px;
+  border-top:3px solid #d4af37;
+}
+
+.site-footer h2 {
+  color:#ffffff;
+  font-size:20px;
+  margin:0 0 6px;
+}
+
+.site-footer p {
+  margin:6px 0;
+  font-size:13px;
+}
+
+.footer-links {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+  margin:12px 0;
+}
+
+.footer-links a {
+  color:#ffcf55;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.footer-copy {
+  border-top:1px solid #49627c;
+  padding-top:10px;
+  margin-top:12px;
 }
 </style>
 </body>
