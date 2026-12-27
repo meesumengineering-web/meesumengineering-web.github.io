@@ -192,7 +192,7 @@ section {padding:65px 0}
   padding:4px;
   box-sizing:border-box;
   transform:none;
-}
+} u
   .model-image img {
   animation: imageAppear 1.2s ease both;
   transition: transform 0.5s ease;
@@ -242,6 +242,65 @@ section {padding:65px 0}
   color:#526174;
   line-height:1.7;
   margin-top:10px;
+}
+/* MG-VSG Vertical Series Premium Design */
+
+.vertical-section {
+  padding:60px 0;
+  background:linear-gradient(180deg,#f3f6fa,#ffffff);
+}
+
+.vertical-models {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.vertical-model {
+  border:1px solid #d4af37;
+  border-radius:15px;
+  overflow:hidden;
+  background:#ffffff;
+  box-shadow:0 6px 22px rgba(16,39,68,.12);
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+
+.vertical-model:hover {
+  transform:translateY(-7px);
+  box-shadow:0 16px 35px rgba(16,39,68,.24);
+  border-color:#b38b20;
+}
+
+.vertical-image {
+  height:280px;
+  background:#e9eef4;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px;
+  border-bottom:3px solid var(--orange);
+  overflow:hidden;
+}
+
+.vertical-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  transition:transform .4s ease;
+}
+
+.vertical-model:hover .vertical-image img {
+  transform:scale(1.04);
+}
+
+@media(max-width:600px) {
+  .vertical-models {
+    grid-template-columns:1fr;
+  }
+
+  .vertical-image {
+    height:250px;
+  }
 }
 .features {background:var(--light)}
 .feature-grid {
@@ -493,42 +552,71 @@ footer {
     </div>
   </div>
 </section>
-<section id="vertical-series" style="padding:60px 20px;background:#f4f6fa">
+<section id="vertical-series" class="vertical-section">
   <div class="wrap">
-    <div class="heading" style="text-align:center;margin-bottom:35px">
-      <h2 style="color:#102b50">SteamGen MG-VSG Vertical Series</h2>
+
+    <div class="heading">
+      <h2>SteamGen MG-VSG Vertical Series</h2>
       <p>High Performance Vertical Steam Generators | 300 KG/hr to 900 KG/hr</p>
     </div>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px">
+    <div class="vertical-models">
 
-      <div style="background:#fff;padding:18px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.10)">
-        <img src="IMG-20261226-WA0002.jpg" alt="MG-VSG-300 Vertical Steam Generator" style="width:100%;height:260px;object-fit:contain">
-        <h3 style="color:#102b50">MG-VSG-300</h3>
-        <p>300 KG/hr Vertical Steam Generator</p>
+      <div class="vertical-model">
+        <div class="vertical-image">
+          <img src="IMG-20261226-WA0002.jpg"
+               alt="MG-VSG-300 Vertical Steam Generator"
+               loading="lazy">
+        </div>
+        <div class="model-info">
+          <h3>SteamGen MG-VSG-300</h3>
+          <div class="capacity">300 KG / HR</div>
+          <p>High performance vertical steam generator.</p>
+        </div>
       </div>
 
-      <div style="background:#fff;padding:18px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.10)">
-        <img src="IMG-20261226-WA0001.jpg" alt="MG-VSG-500 Vertical Steam Generator" style="width:100%;height:260px;object-fit:contain">
-        <h3 style="color:#102b50">MG-VSG-500</h3>
-        <p>500 KG/hr Vertical Steam Generator</p>
+      <div class="vertical-model">
+        <div class="vertical-image">
+          <img src="IMG-20261226-WA0001.jpg"
+               alt="MG-VSG-500 Vertical Steam Generator"
+               loading="lazy">
+        </div>
+        <div class="model-info">
+          <h3>SteamGen MG-VSG-500</h3>
+          <div class="capacity">500 KG / HR</div>
+          <p>Efficient vertical steam generation solution.</p>
+        </div>
       </div>
 
-      <div style="background:#fff;padding:18px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.10)">
-        <img src="IMG-20261226-WA0003.jpg" alt="MG-VSG-700 Vertical Steam Generator" style="width:100%;height:260px;object-fit:contain">
-        <h3 style="color:#102b50">MG-VSG-700</h3>
-        <p>700 KG/hr Vertical Steam Generator</p>
+      <div class="vertical-model">
+        <div class="vertical-image">
+          <img src="IMG-20261226-WA0003.jpg"
+               alt="MG-VSG-700 Vertical Steam Generator"
+               loading="lazy">
+        </div>
+        <div class="model-info">
+          <h3>SteamGen MG-VSG-700</h3>
+          <div class="capacity">700 KG / HR</div>
+          <p>Advanced industrial vertical steam generator.</p>
+        </div>
       </div>
 
-      <div style="background:#fff;padding:18px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.10)">
-        <img src="IMG-20261226-WA0000.jpg" alt="MG-VSG-900 Vertical Steam Generator" style="width:100%;height:260px;object-fit:contain">
-        <h3 style="color:#102b50">MG-VSG-900</h3>
-        <p>900 KG/hr Vertical Steam Generator</p>
+      <div class="vertical-model">
+        <div class="vertical-image">
+          <img src="IMG-20261226-WA0000.jpg"
+               alt="MG-VSG-900 Vertical Steam Generator"
+               loading="lazy">
+        </div>
+        <div class="model-info">
+          <h3>SteamGen MG-VSG-900</h3>
+          <div class="capacity">900 KG / HR</div>
+          <p>High capacity industrial steam generator.</p>
+        </div>
       </div>
 
     </div>
   </div>
-</section>
+</section>>
 <section class="features" id="features">
   <div class="wrap">
     <div class="heading">
